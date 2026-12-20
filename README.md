@@ -1,6 +1,6 @@
 <div align="center">
 
-<a href="https://charlespura.onrender.com/">
+<a href="https://charlespura.com/">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/themes/dark/charles-pura-banner.svg">
     <source media="(prefers-color-scheme: light)" srcset="./assets/themes/light/charles-pura-banner.svg">
