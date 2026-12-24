@@ -155,6 +155,14 @@ MySQL · MariaDB · MongoDB · Firebase · Supabase
 
 Groq API for AI chatbots · MediaPipe and OpenCV for face recognition
 
+### Game development
+
+<p>
+  <img src="./assets/icons/godot.svg" width="44" height="44" alt="Godot Engine" title="Godot Engine" />
+</p>
+
+Godot Engine · GDScript
+
 ### Tools, testing & deployment
 
 <p>
