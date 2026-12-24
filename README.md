@@ -161,7 +161,7 @@ Groq API for AI chatbots · MediaPipe and OpenCV for face recognition
   <img src="./assets/icons/godot.svg" width="44" height="44" alt="Godot Engine" title="Godot Engine" />
 </p>
 
-Godot Engine · GDScript
+Godot Engine
 
 ### Tools, testing & deployment
 
