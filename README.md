@@ -1,6 +1,6 @@
 <div align="center">
 
-<a href="https://charlespura.com/">
+<a href="https://charlespura.vercel.app/">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/themes/dark/charles-pura-banner.svg">
     <source media="(prefers-color-scheme: light)" srcset="./assets/themes/light/charles-pura-banner.svg">
@@ -18,7 +18,7 @@
   <img src="./assets/themes/light/developer-intro.svg" width="640" alt="Full-stack web development: interfaces, APIs, and databases. Always learning. Always building." />
 </picture>
 
-<a href="https://www.charlespura.com/"><img src="https://img.shields.io/badge/View_Portfolio-101114?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=F4F4F2" alt="View my portfolio" /></a>
+<a href="https://charlespura.vercel.app/"><img src="https://img.shields.io/badge/View_Portfolio-101114?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=F4F4F2" alt="View my portfolio" /></a>
 <a href="https://www.linkedin.com/in/charlespura"><img src="https://img.shields.io/badge/LinkedIn-101114?style=for-the-badge" alt="Connect with Charles on LinkedIn" /></a>
 <a href="mailto:charles051902pura@gmail.com"><img src="https://img.shields.io/badge/Get_in_Touch-101114?style=for-the-badge&amp;logo=gmail&amp;logoColor=F4F4F2" alt="Email Charles" /></a>
 
@@ -48,13 +48,13 @@ A few projects that show how I approach different problems, from managing record
       <h3>01 · ATIERA Hotel &amp; Restaurant</h3>
       <p>A hotel and restaurant management system in one Laravel app: front desk, restaurant, HR from hiring to payroll, purchasing and inventory, fleet, and accounting. It also runs a guest booking site, a careers site, a lobby kiosk, and an AI assistant for staff.</p>
       <p><code>Laravel</code> <code>React</code> <code>Inertia.js</code> <code>TypeScript</code> <code>MariaDB</code></p>
-      <p><a href="https://github.com/charlespura/Atiera-Hotel-And-Restaurant"><strong>Explore the code →</strong></a></p>
+      <p><a href="https://charlespura.github.io/atiera-hotel-restaurant-demo/"><strong>Try the demo →</strong></a> · <a href="https://github.com/charlespura/Atiera-Hotel-And-Restaurant">Explore the code</a></p>
     </td>
     <td width="50%" valign="top">
       <h3>02 · Developer Portfolio</h3>
       <p>My portfolio site in seven languages, with an AI chatbot, a terminal page, project case studies, and an admin dashboard.</p>
       <p><code>Next.js</code> <code>TypeScript</code> <code>FastAPI</code> <code>Firebase</code></p>
-      <p><a href="https://www.charlespura.com/"><strong>Visit the live site →</strong></a></p>
+      <p><a href="https://charlespura.vercel.app/"><strong>Visit the live site →</strong></a></p>
     </td>
   </tr>
   <tr>
@@ -82,12 +82,12 @@ A few projects that show how I approach different problems, from managing record
       <h3>06 · chIPON Challenge</h3>
       <p>A gamified savings tracker with daily spins, automatic savings goals, and progress logs. Challenge data stays in the browser with local storage.</p>
       <p><code>React</code> <code>Vite</code> <code>Tailwind CSS</code> <code>JavaScript</code></p>
-      <p><a href="https://github.com/charlespura/chIPON-CHALLENGE"><strong>Explore the code →</strong></a></p>
+      <p><a href="https://charlespura.github.io/chIPON-CHALLENGE/"><strong>Try it live →</strong></a> · <a href="https://github.com/charlespura/chIPON-CHALLENGE">Source code</a></p>
     </td>
   </tr>
 </table>
 
-**More to explore:** [QR Navigation System](https://github.com/charlespura/Blpc-Qr-Navigation-System) · [GitHub Stats Generator](https://github.com/charlespura/githubstats) · [All repositories](https://github.com/charlespura?tab=repositories)
+**More to explore:** [ATIERA: Night Shift](https://atiera-night-shift.vercel.app/) · [KAHON](https://kahon-3d.vercel.app/) · [Open Warrant](https://open-warrant.vercel.app/) · [QR Navigation System](https://github.com/charlespura/Blpc-Qr-Navigation-System) · [GitHub Stats Generator](https://github.com/charlespura/githubstats) · [All repositories](https://github.com/charlespura?tab=repositories)
 
 ## Technologies I work with
 
@@ -159,9 +159,10 @@ Groq API for AI chatbots · MediaPipe and OpenCV for face recognition
 
 <p>
   <img src="./assets/icons/godot.svg" width="44" height="44" alt="Godot Engine" title="Godot Engine" />
+  <img src="./assets/icons/cpp.svg" width="44" height="44" alt="C++" title="C++" />
 </p>
 
-Godot Engine
+Godot Engine · C++ · SDL3
 
 ### Tools, testing & deployment
 
@@ -254,6 +255,6 @@ Contributions, coding streaks, and recent activity at a glance.
 
 Have a project in mind, an idea to explore, or feedback on my work? I'd love to hear from you.
 
-**[Visit my portfolio](https://www.charlespura.com/)** · **[Connect on LinkedIn](https://www.linkedin.com/in/charlespura)** · **[Send me an email](mailto:charles051902pura@gmail.com)**
+**[Visit my portfolio](https://charlespura.vercel.app/)** · **[Connect on LinkedIn](https://www.linkedin.com/in/charlespura)** · **[Send me an email](mailto:charles051902pura@gmail.com)**
 
 [Facebook](https://web.facebook.com/charlespuracp) · [ORCID](https://orcid.org/0009-0004-3419-8788)
