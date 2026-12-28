@@ -40,6 +40,29 @@ class ProfileStatsTests(unittest.TestCase):
         self.assertEqual(len(days), 112)
         self.assertNotEqual(sum(day.count for day in days), data["contributions"]["total"])
 
+    def test_public_and_private_repositories_are_shown_with_the_total(self):
+        data = snapshot()
+        data["user"].update(repos=106, public_repos=98, private_repos=8)
+        svg = stats.overview(*stats.parse_snapshot(data))
+        self.assertIn(">106</text>", svg)
+        self.assertIn(">98 public · 8 private</text>", svg)
+        self.assertIn("106 repositories (98 public · 8 private)", svg)
+
+    def test_card_has_no_repository_split_without_private_repositories(self):
+        for extra in ({}, {"public_repos": 88, "private_repos": 0}):
+            data = snapshot()
+            data["user"].update(extra)
+            svg = stats.overview(*stats.parse_snapshot(data))
+            self.assertIn(">88</text>", svg)
+            self.assertNotIn("private", svg)
+
+    def test_repository_split_must_add_up(self):
+        for extra in ({"public_repos": 80, "private_repos": 7}, {"public_repos": 88}, {"public_repos": 90, "private_repos": -2}):
+            data = snapshot()
+            data["user"].update(extra)
+            with self.subTest(extra=extra), self.assertRaises(ValueError):
+                stats.parse_snapshot(data)
+
     def test_graph_uses_exact_last_30_day_counts(self):
         _, _, days, stamp = stats.parse_snapshot(snapshot())
         svg = stats.recent_graph(days, stamp)

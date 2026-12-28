@@ -5,7 +5,7 @@ Live: python scripts/update_profile_stats.py
 Saved snapshot: python scripts/update_profile_stats.py --input-json snapshot.json
 Offline theme-only rebuild: python scripts/profile_palette.py --assets-dir assets
 
-Input is the existing gtihubstats stats.json schema: generated_at, user,
+Input is the existing githubstats stats.json schema: generated_at, user,
 range, contributions.total, streaks, highlights.best_day, and heatmap.days.
 No token or new third-party stats service is required. Counts are not estimated.
 """
@@ -32,7 +32,7 @@ else:
     from contribution_snake import render_snake
     from profile_palette import ACCENT as SKY, BG, BORDER, HIGHLIGHT as TEAL, LEVELS, MUTED, PANEL, TEXT as WHITE, THEME_CSS, theme_variants
 
-DEFAULT_SOURCE = "https://charlespura.github.io/gtihubstats/stats.json"
+DEFAULT_SOURCE = "https://charlespura.github.io/githubstats/stats.json"
 
 
 @dataclass(frozen=True)
@@ -77,6 +77,10 @@ def parse_snapshot(snapshot: dict) -> tuple[dict, dict, list[Day], datetime]:
         raise ValueError("Invalid GitHub login")
     for field in ("repos", "followers", "following"):
         integer(profile[field], field)
+    # "repos" is public plus private. Data without the split still draws a card, only without the note.
+    split = [integer(profile[field], field) for field in ("public_repos", "private_repos") if field in profile]
+    if split and (len(split) != 2 or sum(split) != profile["repos"]):
+        raise ValueError("Public and private repositories must add up to the total")
     range_start = date.fromisoformat(snapshot["range"]["from"])
     range_end = date.fromisoformat(snapshot["range"]["to"])
     if range_end < range_start or range_end > stamp.date():
@@ -152,8 +156,11 @@ def overview(profile: dict, snapshot: dict, days: list[Day], stamp: datetime) ->
             text(x + 15, y + 27, label, 12),
             text(x + 15, y + 56, value, 24, TEAL if i in (3, 4) else WHITE, font_weight=600),
         ])
+    repo_split = f"{profile['public_repos']:,} public · {profile['private_repos']:,} private" if profile.get("private_repos") else ""
+    if repo_split:
+        body.append(text(537, 117, repo_split, 11, text_anchor="end"))
     body.append(text(30, 264, "*Streaks and totals follow the source range above. The graphs below show the available daily history.", 12))
-    description = f"{profile['login']}: {total:,} contributions, {profile['repos']} repositories, {profile['followers']} followers. Range {start} to {end}. Current streak {current} days; longest streak in this range {longest} days. Source as of {stamp.isoformat()}."
+    description = f"{profile['login']}: {total:,} contributions, {profile['repos']} repositories{f' ({repo_split})' if repo_split else ''}, {profile['followers']} followers. Range {start} to {end}. Current streak {current} days; longest streak in this range {longest} days. Source as of {stamp.isoformat()}."
     return frame("GitHub contribution overview", description, 286, body)
 
 

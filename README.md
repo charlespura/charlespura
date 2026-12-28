@@ -87,7 +87,7 @@ A few projects that show how I approach different problems, from managing record
   </tr>
 </table>
 
-**More to explore:** [QR Navigation System](https://github.com/charlespura/Blpc-Qr-Navigation-System) · [GitHub Stats Generator](https://github.com/charlespura/gtihubstats) · [All repositories](https://github.com/charlespura?tab=repositories)
+**More to explore:** [QR Navigation System](https://github.com/charlespura/Blpc-Qr-Navigation-System) · [GitHub Stats Generator](https://github.com/charlespura/githubstats) · [All repositories](https://github.com/charlespura?tab=repositories)
 
 ## Technologies I work with
 
@@ -246,7 +246,7 @@ Contributions, coding streaks, and recent activity at a glance.
 
 </details>
 
-[Live stats dashboard](https://charlespura.github.io/gtihubstats/) · [GitHub contribution history](https://github.com/charlespura?tab=overview) · [How I generate the data](https://github.com/charlespura/gtihubstats)
+[Live stats dashboard](https://charlespura.github.io/githubstats/) · [GitHub contribution history](https://github.com/charlespura?tab=overview) · [How I generate the data](https://github.com/charlespura/githubstats)
 
 <sub>Charts show the source dataset's update time. Contribution activity includes automated workflow commits.</sub>
 
